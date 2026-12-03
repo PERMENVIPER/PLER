@@ -1,0 +1,10 @@
+{
+  "name": "worker",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
